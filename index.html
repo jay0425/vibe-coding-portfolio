@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nirman Architecture Solution</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#">
+          <img
+            src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/vercel.svg"
+            alt="Logo"
+            class="brand-logo"
+          />
+          <span class="brand-name">Nirman.</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="메뉴 토글" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <nav class="site-nav" aria-label="주요 메뉴">
+          <ul>
+            <li><a class="active" href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#blog">Blog</a></li>
+          </ul>
+        </nav>
+
+        <a class="btn btn-gradient btn-contact" href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1430417934865-589b63ad5c00?q=80&w=1976&auto=format&fit=crop"
+            alt="Skyscrapers background"
+          />
+          <div class="overlay"></div>
+        </div>
+        <div class="container hero-content">
+          <p class="eyebrow">WELCOME TO</p>
+          <h1 class="hero-title">Nirman Architecture Solution</h1>
+          <div class="hero-actions">
+            <a href="#meeting" class="btn btn-gradient">Book A Meeting</a>
+            <a href="#portfolio" class="btn btn-outline">Portfolio</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section container">
+        <h2>About</h2>
+        <p>
+          건축과 공간 경험을 디자인하는 스튜디오입니다. 심플한 구조와 강력한 디테일을 통해 도시의 새로운 리듬을
+          만듭니다.
+        </p>
+      </section>
+
+      <section id="team" class="section container">
+        <h2>Team</h2>
+        <p>다학제 크리에이터로 구성된 팀이 리서치부터 시공까지 전 과정을 함께합니다.</p>
+      </section>
+
+      <section id="portfolio" class="section container">
+        <h2>Portfolio</h2>
+        <div class="grid">
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+        </div>
+      </section>
+
+      <section id="blog" class="section container">
+        <h2>Blog</h2>
+        <p>프로젝트 비하인드와 인사이트를 전합니다.</p>
+      </section>
+
+      <section id="contact" class="section container">
+        <h2>Contact</h2>
+        <p>문의: hello@example.com</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 Nirman Architecture Solution</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
